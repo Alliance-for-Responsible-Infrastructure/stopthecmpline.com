@@ -1,0 +1,269 @@
+<!-- ARI site, ari-safety-concerns page -->
+<style>body main a,body footer a{text-decoration:underline}body h1,body h2,body h3,body h4,body p,body li,body small,body figcaption{color:inherit;margin:0;letter-spacing:normal;font-size:inherit;line-height:inherit;text-transform:none}body a,body a:visited,body a:hover{color:inherit}body ul{margin:0}body button,body input,body select{font-family:inherit}</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Sans+3:wght@400;600;700&display=swap"><style>
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+:root{--pine:#1E3D2F;--deep:#10231A;--green:#2F5B47;--mint:#9FD3B4;--cream:#F6F2E7;--cmp:#B7472A;--cmpd:#8F3620;--line:#D8D0BC;--disp:'Archivo',sans-serif}
+body{margin:0;background:var(--cream);color:var(--pine);font-family:'Source Sans 3',sans-serif;font-size:18px;line-height:1.45}
+h1,h2,h3,p{margin:0}img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.nav{position:absolute;z-index:5;left:0;right:0;top:32px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 32px;color:#fff}
+.nav.solid{position:relative;top:auto;background:var(--deep)}
+.nav img{height:46px;width:auto;background:#fff;border-radius:8px;padding:4px 8px}
+.nav nav{display:flex;align-items:center;gap:24px;font-weight:600;font-size:16px}.nav nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 22px;border-radius:6px;font-weight:700;text-decoration:none}
+.btn.w{background:#fff;color:var(--pine)}.btn.o{border:2px solid #fff;color:#fff}.btn.g{background:var(--green);color:#fff}
+.menu{display:none;font-size:25px;line-height:1;background:none;border:0;color:inherit;cursor:pointer;min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:0}
+.mnav{display:none}
+@media(max-width:820px){.nav.open .mnav{display:block;position:absolute;left:8px;right:8px;top:100%;background:var(--deep);border-radius:8px;padding:6px 0;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.4)}.mnav a{display:block;padding:13px 18px;color:#fff;font-weight:600;text-decoration:none}}
+.hero{position:relative;min-height:820px;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,35,26,.62) 0,rgba(16,35,26,.1) 28%,rgba(16,35,26,.9) 72%,#10231A 100%)}
+.herotext{position:relative;z-index:2;padding-bottom:46px;width:100%}
+.label{position:absolute;z-index:2;right:12px;top:84px;font-size:11px;background:rgba(16,35,26,.78);padding:4px 8px;border-radius:3px}
+h1{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:120px;line-height:.93;text-transform:uppercase;letter-spacing:-.015em;max-width:9.6em}
+.claim{font-family:var(--disp);font-weight:700;font-size:33px;line-height:1.14;margin:20px 0 10px;color:var(--mint)}
+.lede{font-size:21px;line-height:1.38;max-width:39em}.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.next{display:block;height:32px;line-height:32px;background:#0A1711;color:var(--cream);font-size:14px;text-decoration:none}.next .wrap{display:flex;gap:10px}.next b{color:var(--mint)}#nextText{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.next em{font-style:normal;opacity:.75;white-space:nowrap}.next .wrap{font-size:13.5px}.next .nd{margin-right:14px}.next .nd b{color:var(--cream);margin-right:5px}
+.story{background:var(--cmp);color:#fff;padding:70px 0}
+.story h2{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:66px;line-height:1;max-width:15em}
+.storysub{font-size:25px;line-height:1.3;font-weight:600;margin-top:18px;max-width:38em}
+.pair{display:grid;grid-template-columns:1fr 1fr;margin-top:32px;border-top:3px solid rgba(255,255,255,.7)}
+.side{padding:24px 40px 0 0}.side+.side{padding-left:40px;border-left:1px solid rgba(255,255,255,.4)}
+.when{font-weight:700;font-size:16px}.side h3{font-family:var(--disp);font-weight:700;font-size:38px;line-height:1.1;margin:8px 0 14px}.exact{font-size:16px;line-height:1.45}
+.which{display:inline-block;margin-top:30px;font-family:var(--disp);font-weight:700;font-size:23px;color:#fff}
+.voices{padding:74px 0 66px}
+h2.sec{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:62px;line-height:1;max-width:16em}
+.intro{font-size:22px;line-height:1.35;margin-top:14px;max-width:37em}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin-top:30px;border-top:3px solid var(--pine)}
+.v{padding:20px 0;border-bottom:1px solid var(--line)}.v h3{font-family:var(--disp);font-weight:700;font-size:23px;line-height:1.15;margin-bottom:6px}.v p{font-size:18px}
+.hold{background:#FFF0B8;color:#5A4500;font-size:14px;font-weight:700;padding:2px 8px;border-radius:3px;display:inline-block;margin-top:5px}
+.doors{background:var(--deep);padding:66px 0 70px;color:#fff}.doors h2.sec{color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px}
+.tile{display:flex;flex-direction:column;background:var(--pine);padding:30px;border-radius:6px;text-decoration:none;min-height:262px}
+.tile h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:47px;line-height:1}
+.tile p{font-size:19px;margin-top:12px;line-height:1.35}.tile .go{margin-top:auto;padding-top:16px;font-weight:700;color:var(--mint);font-size:18px}
+.tile.action{background:var(--green)}.tile.action .go{color:#fff}
+.tile.wide{grid-column:1/-1;min-height:0;background:var(--mint);color:var(--deep)}.tile.wide .go{color:var(--deep)}.tile.wide p{font-size:21px;max-width:42em}
+.foot .poll{background:#fff;border-left:6px solid var(--green);padding:18px 20px;margin-top:22px;max-width:620px}.foot .poll strong{font-family:var(--disp);font-size:20px;display:block;line-height:1.2}.foot .poll p{font-size:16px;margin-top:4px}.foot .poll button{font:inherit;font-weight:700;padding:8px 15px;border-radius:999px;border:2px solid var(--pine);background:transparent;color:var(--pine);margin:10px 6px 0 0;cursor:pointer}
+.hs-link{display:flex;align-items:center;gap:18px;margin-top:16px;padding:18px 24px;border:1.5px solid rgba(255,255,255,.4);border-radius:6px;text-decoration:none}.hs-link b{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:28px;white-space:nowrap}.hs-link span{flex:1;font-size:18px;line-height:1.3}.hs-link em{font-style:normal;font-weight:700;color:var(--mint);white-space:nowrap}
+@media(max-width:820px){.hs-link{flex-direction:column;align-items:flex-start;gap:6px;padding:16px}.tile.wide p{font-size:19px}}
+.mini{display:flex;gap:26px;margin-top:14px}.mini b{display:block;font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:40px;line-height:1;color:var(--mint)}.mini span{font-size:14px;line-height:1.2;display:block;margin-top:3px}
+.foot{background:var(--cream);padding:54px 0}.foot h2{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:56px;line-height:1}.foot p{font-size:20px;margin-top:10px;max-width:42em}
+.signup{display:flex;gap:8px;margin-top:20px;max-width:470px}.signup input{flex:1;min-width:0;min-height:50px;padding:10px 12px;border:1.5px solid #B9B09A;border-radius:6px;font-size:17px}.foot small{display:block;margin-top:20px;font-size:14px}
+.hs{position:relative;display:grid;background:var(--deep);color:#fff;overflow:hidden}
+.hs-slide{grid-area:1/1;position:relative;display:flex;align-items:flex-end;min-height:800px;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.hs-slide.on{opacity:1;visibility:visible}
+.hs-slide .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s1:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,35,26,.68) 0,rgba(16,35,26,.34) 24%,rgba(16,35,26,.93) 62%,#10231A 100%)}
+.s1 .bg{left:auto;right:-12px;top:-6px;width:62%;height:calc(100% + 6px);object-position:0 0}
+.s1:after{background:linear-gradient(180deg,rgba(16,35,26,.40) 0,rgba(16,35,26,.40) 22%,rgba(16,35,26,.93) 60%,#10231A 100%),linear-gradient(90deg,#10231A 39%,rgba(16,35,26,0) 60%)}
+@media(max-width:820px){.s1 .bg{left:0;right:auto;top:0;width:100%;height:100%;object-position:18% 0}.s1:after{background:linear-gradient(180deg,rgba(16,35,26,.45) 0,rgba(16,35,26,.45) 18%,rgba(16,35,26,.93) 48%,#10231A 100%)}}
+.s2{background:#0C1C15}.s3{background:#0C1C15}
+.impphoto{position:absolute;top:0;right:0;height:100%;width:64%;object-fit:cover;object-position:62% 50%}
+.photocap{top:auto;bottom:84px;right:12px;max-width:430px;line-height:1.3}.photocap a{color:#fff}
+.s3:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--green) 0,var(--green) 40%,rgba(47,91,71,0) 52%)}
+.routemap{position:absolute;top:0;right:0;height:100%;width:auto;aspect-ratio:1/1}
+.s2:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,28,21,.82) 0,rgba(12,28,21,0) 130px),linear-gradient(0deg,rgba(12,28,21,.86) 0,rgba(12,28,21,0) 120px),linear-gradient(90deg,#0C1C15 0,#0C1C15 40%,rgba(12,28,21,0) 52%)}
+.maplabel{top:auto;bottom:84px;right:12px}
+.s2 .hs-text>*{max-width:560px}.s2 .hs-h{font-size:80px}.s2 .hs-stats{grid-template-columns:repeat(3,auto);justify-content:start;gap:26px}.s2 .hs-stats b{font-size:62px}.s2 .hs-stats span{font-size:15px;max-width:150px}.s2 .lede{font-size:19px}
+.s3-grid{display:grid;grid-template-columns:1fr;gap:20px}.s3-grid>*{max-width:560px}.s3 .hs-h{font-size:76px}.s3 .lede{font-size:19px}.hs .s3 .lede{max-width:560px}
+.cal-head{font-family:var(--disp);font-weight:700;font-size:18px;margin-bottom:8px;color:var(--mint)}
+.cals{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cal-card{background:var(--cream);color:var(--pine);border-radius:6px;padding:9px 12px;display:flex;align-items:center;gap:12px}
+.cal-d{flex:none;text-align:center;min-width:34px}.cal-d small{display:block;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}.cal-d b{display:block;font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:32px;line-height:.95}
+.cal-t strong{display:block;font-size:14px;line-height:1.18}.cal-t span{display:block;font-size:12px;line-height:1.2;margin-top:2px}
+.hs-text{position:relative;z-index:2;width:100%;padding-top:96px;padding-bottom:92px}
+.hs h1,.hs-h{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:112px;line-height:.94;text-transform:uppercase;letter-spacing:-.015em;max-width:9.5em;margin:0 0 18px}
+.hs h1{font-size:92px;max-width:12em}
+.hs .lede{max-width:40em}.hs .s2 .lede{max-width:560px}
+.rec-row{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:22px;border-top:2px solid rgba(255,255,255,.55)}
+.rec-item{padding:14px 20px 0 0}.rec-item+.rec-item{padding-left:20px;border-left:1px solid rgba(255,255,255,.28)}
+.rec-item h3{font-family:var(--disp);font-weight:700;font-size:20px;line-height:1.14;margin-bottom:5px;color:var(--mint)}.rec-item p{font-size:16px;line-height:1.35}
+.hs-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin:6px 0 26px}.hs-stats b{display:block;font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:104px;line-height:1;color:var(--mint)}.hs-stats span{display:block;font-size:18px;line-height:1.25;margin-top:6px}
+.hs-ctl{position:absolute;left:0;right:0;bottom:24px;z-index:4}.hs-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hs-tabs{display:flex;gap:6px}.hs button{font:inherit;color:#fff;background:transparent;border:0;cursor:pointer}
+.hs-tab{padding:8px 4px;margin-right:18px;font-weight:600;font-size:16px;border-bottom:3px solid rgba(255,255,255,.3) !important;min-height:44px}
+.hs-tab[aria-selected="true"]{border-bottom-color:var(--mint) !important;color:var(--mint) !important}
+.hs-btns{display:flex;gap:6px}.hs-btns button{min-width:44px;min-height:44px;border:1.5px solid rgba(255,255,255,.55);border-radius:6px;padding:0 12px;font-weight:600;font-size:16px}
+.banner{background:#FFF0B8;color:#5A4500;font-weight:700;text-align:center;padding:10px 16px;font-size:16px}
+.tophead{background:var(--deep);color:#fff;padding:56px 0 60px}.tophead h1{font-size:96px;max-width:11em}.tophead .lede{margin-top:16px}
+.rec{padding:58px 0 64px}.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.r{background:#fff;padding:24px;border-radius:6px;border-top:6px solid var(--cmp);display:flex;flex-direction:column}
+.yr{font-weight:700;font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--cmpd)}
+.big{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:58px;line-height:1;color:var(--pine);margin:6px 0 2px}
+.r h3{font-family:var(--disp);font-weight:700;font-size:23px;line-height:1.14;margin:4px 0 8px}.r p{font-size:17px;line-height:1.4}.r .s{margin-top:auto;padding-top:12px;font-size:14px;opacity:.82}
+.why{background:var(--pine);color:#fff;padding:46px 0}.why p{font-family:var(--disp);font-weight:700;font-size:32px;line-height:1.2;max-width:27em}
+.letters{padding:58px 0 66px}.lgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.l{display:block;background:var(--deep);color:#fff;padding:26px;border-radius:6px;text-decoration:none}.l h3{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.14}.l p{margin-top:7px;font-size:17px}.l span{display:block;margin-top:12px;font-weight:700;color:var(--mint)}
+@media(max-width:820px){.impphoto{top:60px;left:0;width:100%;height:360px;object-position:50% 40%}.s2:after{background:linear-gradient(180deg,rgba(12,28,21,.3) 0,rgba(12,28,21,0) 110px,rgba(12,28,21,0) 320px,#0C1C15 420px)}.hs .photocap{top:66px;bottom:auto;left:8px;right:8px;max-width:none}.routemap{top:60px;left:50%;transform:translateX(-50%);width:auto;height:340px}.s3{background:#0C1C15;align-items:flex-end}.s3:after{background:linear-gradient(180deg,rgba(47,91,71,0) 0,rgba(47,91,71,0) 300px,var(--green) 400px)}.hs .maplabel{top:66px;bottom:auto;left:8px;right:auto}.wrap.s3-grid.hs-text{padding-top:400px}.s3-grid>*{max-width:none}.hs .s3 .lede{max-width:none}.cal-card.extra{display:none}.s2 .hs-text>*{max-width:none}.hs .s2 .lede{max-width:none}.s2 .hs-h,.s3 .hs-h{font-size:56px}.s2 .hs-stats{grid-template-columns:repeat(3,1fr);gap:10px}.s2 .hs-stats span{max-width:none;font-size:13px}.s2 .hs-stats b{font-size:37px}.s3-grid{gap:18px}.cal-card{flex-direction:column;align-items:flex-start;gap:4px;padding:10px}.cal-d{text-align:left}.cal-t strong{font-size:14px}.hs-slide{min-height:0}.wrap.hs-text{padding:140px 16px 132px}.hs h1,.hs-h{font-size:56px}.rec-row{grid-template-columns:1fr;margin-top:16px}.rec-item,.rec-item+.rec-item{padding:9px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.2)}.rec-item h3{font-size:18px}.rec-item p{font-size:15px}.hs-stats{grid-template-columns:1fr;gap:12px}.hs-stats b{font-size:62px}.hs-ctl{bottom:12px}.hs-row{flex-direction:column;align-items:stretch;gap:8px}.hs-tab{margin-right:0;font-size:13px;flex:1;white-space:nowrap}.hs-btns{justify-content:flex-end}.mini{flex-wrap:wrap;gap:14px 22px}.mini div{flex:1 1 40%}.wrap{padding:0 16px}.nav{padding:10px 16px}.nav nav a:not(.btn){display:none}.menu{display:inline-flex}.hero{min-height:780px}h1{font-size:62px}.claim{font-size:26px}.lede{font-size:18px}.label{top:76px;right:8px}.story{padding:44px 0}.story h2,h2.sec{font-size:42px}.pair,.vgrid,.tiles,.rgrid,.lgrid{grid-template-columns:1fr}.storysub{font-size:20px}.side,.side+.side{padding:20px 0;border-left:0}.side+.side{border-top:1px solid rgba(255,255,255,.4)}.side h3{font-size:30px}.next .wrap{font-size:13px}.next em{display:none}.next .nd{display:none;margin-right:0}.next .nd.on{display:inline}#nextText.all{overflow-x:auto;text-overflow:clip}#nextText.all .nd{display:inline;margin-right:16px}.voices,.doors{padding:46px 0}.intro{font-size:19px}.tile{min-height:0;padding:24px}.tile h3{font-size:38px}.foot h2{font-size:42px}.tophead h1{font-size:58px}.tophead{padding:40px 0}.why p{font-size:26px}.big{font-size:50px}}
+</style><style>
+.imp-top{background:var(--deep);color:#fff;padding:54px 0 46px}
+.imp-top h1{font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:104px;line-height:.94;text-transform:uppercase;letter-spacing:-.015em}
+.imp-top .lede{margin-top:14px}
+.imp-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px;border-top:2px solid rgba(255,255,255,.55)}
+.imp-stats>div{padding:16px 22px 0 0}.imp-stats>div+div{padding-left:22px;border-left:1px solid rgba(255,255,255,.25)}
+.imp-stats b,.fact b{display:block;font-family:var(--disp);font-stretch:75%;font-weight:800;line-height:1}
+.imp-stats b{font-size:68px;color:var(--mint)}.imp-stats span{display:block;font-size:16px;line-height:1.3;margin-top:6px}
+.phase{margin-top:26px;font-family:var(--disp);font-weight:700;font-size:25px;line-height:1.2;color:var(--mint)}.phase a{font-family:'Source Sans 3',sans-serif;font-weight:600;font-size:16px;color:#fff}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.jump a{border:1.5px solid rgba(255,255,255,.5);border-radius:999px;padding:7px 15px;font-weight:600;font-size:15px;text-decoration:none}
+.imp{padding:70px 0}.imp.dark{background:var(--pine);color:#fff}.imp.cmp{background:#fff}
+.kick{font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--cmp)}.imp.dark .kick{color:var(--mint)}
+.imp h2{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:64px;line-height:.98;margin:8px 0 16px;max-width:15em}
+.imp-lead{font-size:22px;line-height:1.36;max-width:36em}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:start;margin-top:26px}
+.facts{display:grid;gap:0}.fact{padding:15px 0;border-top:1px solid var(--line)}.imp.dark .fact{border-top-color:rgba(255,255,255,.25)}
+.fact b{font-size:52px;color:var(--pine)}.imp.dark .fact b{color:var(--mint)}.fact p{font-size:18px;line-height:1.35;margin-top:4px}
+.says{background:var(--cream);border-left:6px solid var(--cmp);padding:18px 20px;margin-top:20px;font-size:18px;line-height:1.38}.says strong{display:block;font-family:var(--disp);margin-bottom:5px}
+.imp.dark .says{color:var(--pine)}
+.pic{margin:0}.pic img{width:100%;border-radius:6px;display:block}.pic figcaption{font-size:14px;line-height:1.3;margin-top:8px}
+.quote{font-family:var(--disp);font-weight:700;font-size:30px;line-height:1.16;margin:22px 0 6px}
+.src{font-size:14px;line-height:1.35;margin-top:14px;opacity:.86}.src a{text-decoration:underline}
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}.place{background:#fff;border-top:5px solid var(--green);border-radius:4px;padding:16px 18px;font-family:var(--disp);font-weight:700;font-size:21px;line-height:1.14}.imp.cmp .place{background:var(--cream)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.card{background:rgba(255,255,255,.08);border-radius:6px;padding:24px}.card h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:38px;line-height:1;color:var(--mint);margin-bottom:10px}.card p{font-size:18px;line-height:1.36}.card p+p{margin-top:10px}
+.ask{margin-top:24px;font-size:20px;font-weight:600}
+.tplaces{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:26px;border-top:3px solid var(--pine)}.tp{padding:14px 18px 0 0}.tp+.tp{padding-left:18px;border-left:1px solid var(--line)}.tp h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:29px;line-height:1}.tp ul{list-style:none;margin:10px 0 0;padding:0}.tp li{font-size:17px;line-height:1.25;padding:6px 0;border-bottom:1px solid var(--line)}
+.implmap{display:block;width:100%;height:auto;border-radius:6px}
+.mapsplit{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;margin-top:26px;align-items:start}
+.pic figcaption b{display:inline-block;width:22px;height:8px;border-radius:2px;margin-right:4px;vertical-align:middle}.k1{background:#E2663F}.k2{background:#9FD3B4}.k3{background:repeating-linear-gradient(90deg,#2F5B47 0 6px,transparent 6px 10px)}
+.numlist .ntown{padding:0 0 12px}.ntown h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:27px;line-height:1;margin-bottom:6px}.ntown ul,.streams{list-style:none;margin:0;padding:0}.ntown p{font-size:16px;line-height:1.3}
+.ntown li,.streams li{display:flex;gap:9px;align-items:flex-start;font-size:17px;line-height:1.22;padding:3px 0}.ntown i,.streams i{flex:none;font-style:normal;font-weight:700;font-size:13px;width:24px;height:24px;line-height:24px;text-align:center;border-radius:50%;background:var(--deep);color:var(--cream)}.streams{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;margin-bottom:10px}
+@media(max-width:820px){.mapsplit{grid-template-columns:1fr;gap:18px}}
+.earn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}.earn>div{padding:24px;border-radius:6px}.earn .yes{background:var(--cmp);color:#fff}.earn .no{background:#fff}.earn h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:38px;line-height:1;margin-bottom:12px}.earn ul{margin:0;padding-left:20px;font-size:20px;line-height:1.4}
+.vgrid2{display:grid;grid-template-columns:1fr 1fr;gap:0 52px;margin-top:26px;border-top:3px solid #fff}.vc{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.25)}.vc h3{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:32px;line-height:1;color:var(--mint);margin-bottom:9px}.vc p{font-size:20px;line-height:1.34}.vc p+p{margin-top:8px}.vc .src{font-size:14px}
+.steps3{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.st{background:#fff;border-top:6px solid var(--green);padding:22px;border-radius:4px;font-size:20px;line-height:1.3}.st b{display:block;font-family:var(--disp);font-stretch:75%;font-weight:800;font-size:46px;line-height:1;color:var(--green);margin-bottom:7px}
+@media(max-width:820px){.tplaces{grid-template-columns:1fr 1fr;gap:0 12px}.tp,.tp+.tp{padding:14px 0 6px;border-left:0}.earn,.vgrid2,.steps3{grid-template-columns:1fr}.tp h3{font-size:25px}.vc p{font-size:18px}}
+.band{background:var(--green);color:#fff;padding:54px 0}.band h2{font-family:var(--disp);font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:56px;line-height:1}.band p{font-size:20px;margin-top:10px;max-width:38em}
+@media(max-width:820px){.imp-top{padding:34px 0}.imp-top h1{font-size:60px}.imp-stats{grid-template-columns:1fr 1fr;gap:16px 0}.imp-stats>div{padding:12px 12px 0 0}.imp-stats>div+div{padding-left:0;border-left:0}.imp-stats>div:nth-child(even){padding-left:12px;border-left:1px solid rgba(255,255,255,.25)}.imp-stats b{font-size:50px}.imp-stats span{font-size:14px}.phase{font-size:21px}.imp{padding:44px 0}.imp h2{font-size:44px}.imp-lead{font-size:19px}.split,.tri{grid-template-columns:1fr;gap:24px}.places{grid-template-columns:1fr 1fr}.place{font-size:17px;padding:12px}.fact b{font-size:44px}.quote{font-size:25px}.band h2{font-size:40px}}
+
+.imp.alt{background:#fff}.topic-body{max-width:760px}.topic-body h3{font-family:var(--disp);font-weight:700;font-size:28px;line-height:1.16;margin:28px 0 8px}.topic-body>h3:first-child{margin-top:6px}.topic-body p{font-size:19px;line-height:1.46;margin-top:12px}
+.topic-body .callout{font-family:var(--disp);font-weight:700;font-size:25px;line-height:1.24;border-left:6px solid var(--green);padding:6px 0 6px 20px;margin:22px 0}
+.policy-table-wrap{overflow-x:auto;margin-top:16px}.policy-table{border-collapse:collapse;width:100%;background:#fff}.policy-table th{background:var(--pine);color:#fff;text-align:left;padding:11px 13px;font-size:15px}.policy-table td{padding:11px 13px;border-bottom:1px solid var(--line);font-size:17px;line-height:1.3;vertical-align:top}.policy-table .std{font-family:var(--disp);font-weight:700;white-space:nowrap}
+.topic-body .cap{font-size:15px;line-height:1.35;opacity:.85}
+.card.ask{background:var(--pine);color:#fff;border-radius:6px;padding:24px;margin-top:26px}.card.ask h3{color:var(--mint);margin:0 0 8px;font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:32px;line-height:1}.card.ask p{margin-top:0}.card.ask ul{margin:10px 0 0;padding-left:20px}.card.ask li{font-size:18px;line-height:1.34;margin:8px 0}.card.ask a{color:#fff}
+.band ul{margin:14px 0 0;padding-left:20px;max-width:46em}.band li{font-size:19px;line-height:1.36;margin:8px 0}.band .small{font-size:18px;margin-top:14px}
+.source-list{list-style:none;margin:22px 0 0;padding:0;columns:2;column-gap:40px}.source-list li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.34}.src-name{font-family:var(--disp);font-weight:700}
+@media(max-width:820px){.topic-body h3{font-size:24px}.topic-body p{font-size:18px}.source-list{columns:1}.card.ask h3{font-size:27px}}
+</style><a class="next" href="/take-action#dates"><span class="wrap"><b>Next</b><span id="nextText">Upcoming meetings</span><em>All dates &rarr;</em></span></a><header class="nav solid"><a href="/"><img src="/assets/stop-the-cmp-line-logo.png" alt="Stop the CMP Line, Alliance for Responsible Infrastructure"></a><nav><a href="/independent-review">Independent Review</a><a href="/the-case">The Case</a><a href="/impacts">Impacts</a><a href="/ari-safety-concerns">Health &amp; Safety</a><a href="/take-action">Take Action</a><a href="/resources">Resources</a><a class="btn w" href="https://www.gofundme.com/f/fund-cmp-corridor-intervenors">Donate</a><button type="button" class="menu" aria-label="Open menu" aria-expanded="false" onclick="var n=this.closest('.nav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false')">&#9776;</button></nav><div class="mnav"><a href="/independent-review">Independent Review</a><a href="/the-case">The Case</a><a href="/impacts">Impacts</a><a href="/ari-safety-concerns">Health &amp; Safety</a><a href="/take-action">Take Action</a><a href="/resources">Resources</a></div></header><main><section class="imp-top"><div class="wrap"><p class="kick" style="color:var(--mint)">Beyond the docket &middot; Alliance for Responsible Infrastructure</p><h1>Health and safety.</h1><p class="lede">Three concerns we're tracking outside our formal case in this docket: electromagnetic fields, herbicide use in vegetation management, and wildfire risk in a changing climate.</p><div class="jump"><a href="#emf">Electromagnetic fields</a><a href="#herbicides">Herbicides</a><a href="#wildfire">Wildfire &amp; climate</a><a href="#sources">Sources</a></div></div></section><section class="imp"><div class="wrap"><div class="topic-body">
+    <p>Our case in this docket challenges CMP's claimed need, protects the integrity of our communities, and pushes for planning that actually works — not just for Portland, but for the towns this line runs through. That's where our filings, our data requests, and our expert testimony are focused, for all the reasons laid out elsewhere on this site.</p>
+
+    <p>Separately — as neighbors, parents, and community members, not as a legal argument in the docket — many of us are also genuinely concerned about what runs through the air above this corridor, what gets sprayed on the ground beneath it, and what happens when overhead lines meet a hotter, stormier Maine. We want to be direct about each concern, and direct about what the evidence does and doesn't show.</p>
+  </div></div></section><section class="imp alt"><div class="wrap"><h2 id="emf">Electromagnetic fields</h2><div class="topic-body">
+    <h3>There's clear reason for concern.</h3>
+    <p>Research and data are incomplete — but that reflects how hard this is to study, not that there's nothing to find. No ethics board would ever approve deliberately exposing people, let alone children, to high-voltage fields to see what happens, so scientists have to piece the answer together by observing populations after the fact — a slower, messier way to get to a clean answer. On top of that limit, no study has yet confirmed a biological mechanism, and because the health outcomes in question are rare, the number of cases available to study is small enough to make other explanations hard to rule out.</p>
+    <p>Even working within those limits, the pattern that has emerged is hard to wave away. Studies of childhood leukemia near high-voltage lines have found a real, repeated statistical association at higher exposure levels, enough that the International Agency for Research on Cancer classified this type of exposure as a possible carcinogen in 2002. The exposure levels most people near transmission lines actually experience are lower than what the strongest studies looked at — which is exactly why this remains a live, open question rather than one that's been closed in either direction.</p>
+    <p class="callout">A gap in the evidence isn't proof of safety — it's proof that the question hasn't been definitively answered.</p>
+    <p>The research on high-voltage lines and neurodegenerative disease, including Alzheimer's, is newer and thinner, but pointing in the same direction: a large 2026 Swiss cohort study of 3.5 million adults found a statistical association between residential proximity to power lines and Alzheimer's mortality. The researchers themselves are candid that this doesn't establish a mechanism — but it's one more data point suggesting this deserves real caution, not dismissal.</p>
+
+    <h3>Other countries aren't waiting for certainty</h3>
+    <p>Several European countries have already decided that this gap in the evidence is reason enough to keep new high-voltage lines away from homes and schools — without waiting for the research to be settled. That's the same judgment we're asking CMP and the Commission to make here: when there's a real, live question about safety, the responsible move is to route around people, not through them.</p>
+    <div class="policy-table-wrap">
+      <table class="policy-table">
+        <thead><tr><th>Country</th><th>Standard</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td>Italy</td><td class="std">3 µT</td><td>Binding "quality objective" — new lines and new sensitive buildings (homes, schools) must be sited to stay under this level. (DPCM 8 July 2003)</td></tr>
+          <tr><td>Switzerland</td><td class="std">1 µT</td><td>Binding installation limit for new or modified lines near homes, schools, and other "sensitive use" sites — a tenth of the general public limit. (NISV/ORNI)</td></tr>
+          <tr><td>Netherlands</td><td class="std">0.4 µT</td><td>National precautionary advice: avoid siting new lines so that children's homes, schools, or daycares fall inside this exposure band. (RIVM)</td></tr>
+          <tr><td>France</td><td class="std">1 µT</td><td>2013 ministerial instruction recommending schools, hospitals, and daycares not be newly sited above this level near lines.</td></tr>
+          <tr><td>Sweden</td><td class="std">0.4 µT</td><td>Not law — but the national grid operator, Svenska kraftnät, applies this as its own working threshold for new lines.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">Italy and Switzerland's figures are binding regulatory limits. The Netherlands, France, and Sweden figures are precautionary guidance or self-applied practice, not law — we're citing them as evidence of how seriously other governments and grid operators take this question, not as claims that they're legally required.</p>
+    <div class="card ask">
+      <h3>What we're asking for</h3>
+      <p>When there's a real, live question about safety, the responsible move is to route around people, not through them. Specifically:</p>
+      <ul>
+        <li>A setback from homes and schools: 300 feet for above-ground high-voltage transmission lines and 50 feet for underground lines, the standard in our charter.</li>
+        <li>A real evaluation of undergrounding and alternate routing for the stretches closest to homes, schools and daycares.</li>
+        <li>CMP's modeled magnetic-field levels at the edge of the right-of-way, at nearby property lines and at the school campus, made public before any design is approved.</li>
+      </ul>
+    </div></div></div></section><section class="imp"><div class="wrap"><h2 id="herbicides">Herbicides and vegetation management</h2><div class="topic-body">
+    <h3>What actually happens under the lines</h3>
+    <p>Keeping a transmission right-of-way clear isn't just mowing. CMP's vegetation management plan for its transmission corridors, filed with the Maine Board of Pesticides Control, uses herbicide spraying — low-pressure foliar spray and cut-stump treatment on brush over 8 feet — on a roughly four-to-five-year cycle, using products including Garlon, Arsenal, Milestone, Rodeo, and Stalker. Clearing the full width of the right-of-way for this project, plus hazard trees 15–20 feet beyond its edge, means that treatment zone can reach land that is wooded today — closer to homes, wells, children's play areas, schools, and the conserved land along this corridor.</p>
+    <p>This isn't hypothetical: in 2013, CMP sprayed herbicide along a public walking trail on the Messalonskee Stream in Oakland, Maine, without advance notice to the town, prompting resident complaints over runoff into the stream. On the separate NECEC corridor project, CMP committed in writing not to use herbicides on that new corridor at all — after public and regulatory pushback. That's the precedent we think should apply here too: CMP has shown it will change its herbicide practice when a community pushes for it.</p>
+
+    <h3>What the science says — and where it's genuinely disputed</h3>
+    <p>Glyphosate, one of the most commonly used ROW herbicides, was classified by the World Health Organization's cancer research arm (IARC) as "probably carcinogenic to humans" in 2015 — a stronger classification than the one used for electromagnetic fields above. The EPA disagrees, and maintains glyphosate is not likely to be carcinogenic under normal label use. That disagreement is not settled: in 2022, a federal appeals court vacated EPA's own human-health reasoning on glyphosate and sent it back for reconsideration, which EPA is still redoing.</p>
+    <p>Two other herbicides in CMP's plan carry their own flags: triclopyr can cause permanent eye damage on direct contact and is toxic to fish and aquatic life, and imazapyr is prone to leaching into groundwater and running off — a specific concern for anyone near a well. Whichever way the glyphosate cancer classification debate resolves, the drift, runoff, and groundwater concerns with these other chemicals hold on their own, and get more serious the closer spraying happens to homes and wells.</p>
+    <div class="card ask">
+      <h3>What we're asking for</h3>
+      <p>At minimum: real advance notice to every household near the corridor before any spraying, buffer zones around homes, wells, schools, and conserved land that go beyond the state's minimums, and consideration of non-herbicide vegetation management in the areas closest to where people live. CMP has already agreed to something close to a full herbicide-free commitment on another corridor when asked — we don't think that's an unreasonable thing to ask for here too.</p>
+    </div></div></div></section><section class="imp alt"><div class="wrap"><h2 id="wildfire">Wildfire and climate resilience</h2><div class="topic-body">
+    <h3>Climate change is raising the risk</h3>
+    <p>Maine is getting hotter, and the state's own climate scientists project &ldquo;an earlier fire season,&rdquo; &ldquo;longer periods of high-fire risk,&rdquo; and &ldquo;more than a doubling of fire probability in the state.&rdquo; We're already seeing it: in 2025, Maine had roughly four times its usual number of late-summer and fall wildfires. The state's assessment also names the places it considers most vulnerable &mdash; the wooded neighborhoods where homes meet forest. That's exactly where this corridor runs.</p>
+
+    <h3>Overhead lines are a fire risk</h3>
+    <p>Above-ground transmission lines can start fires when hardware wears out, trees fall into the wires, or wind brings lines down. California's deadliest wildfire, the 2018 Camp Fire, was started by a worn hook on a 115 kV line &mdash; the same voltage CMP is proposing here. It destroyed the town of Paradise and killed 85 people. Nationally, fires started by power lines have grown roughly 13-fold since the early 1990s. In a hotter climate, that risk only grows, for as long as the line stands.</p>
+    <p>A new overhead line also makes fires harder to fight: firefighting aircraft and ground crews have to keep their distance from live high-voltage lines. And utilities increasingly cut power during fire weather to prevent ignitions &mdash; which would shut off the well pumps many homes along this route depend on for water.</p>
+
+    <h3>Undergrounding is the safer alternative</h3>
+    <p>Burying the line largely removes its ability to start a wildfire. It keeps the line out of the path of falling trees and storms, and it spares the mature tree canopy that shades, cools, and shelters our neighborhoods. It deserves a real evaluation for the wooded, residential stretches of this route, alongside battery storage and local generation.</p>
+    <div class="card ask">
+      <h3>What we're asking for</h3>
+      <ul>
+      <li>A genuine evaluation of undergrounding for the most sensitive, wooded, residential stretches of the route.</li>
+      <li>Fire-safety commitments in writing for the life of the line. The national tree-clearing standard for transmission lines doesn't automatically cover 115 kV lines, so CMP should commit to how it will manage trees along the corridor, including hazard trees just outside it; how often poles and hardware will be inspected up close; and fire-season settings that shut the line off faster after a fault.</li>
+      <li>A clear comparison of how the overhead design and more resilient alternatives would hold up in the hotter, stormier Maine the state's scientists project.</li>
+      <li>The pole design and wind rating planned for a stormier Maine.</li>
+</ul>
+    </div></div></div></section><section class="band"><div class="wrap"><h2 id="what-you-can-do">What you can do</h2><ul>
+      <li>Share this page with your neighbors — the more people who've actually read the research, the harder it is for this concern to be waved away.</li>
+      <li>Raise it directly with your town councilors and ask where they stand on siting high-voltage infrastructure and herbicide spraying near homes and schools.</li>
+      <li>Contact your state representative or senator — a specific, personal concern from a constituent carries real weight.</li>
+      <li>Bring it up in public comment and at town meetings, alongside the property-impact and procedural concerns already documented on this site.</li>
+    </ul><p class="small">We encourage you to reach your own conclusions and make your position — and your community's — clear to the people making this decision.</p><div class="ctas"><a class="btn w" href="/take-action">Take action</a><a class="btn o" href="/#updates">Get updates</a></div></div></section><section class="imp"><div class="wrap"><div class="topic-body"><p>ARI's formal case in this docket will keep focusing on whether this project is actually needed, on protecting the integrity of our communities, and on pushing for planning that delivers acceptable outcomes — not just for Portland, but for the towns this line runs through.</p></div><h2 id="sources" style="margin-top:44px">Sources</h2><ul class="source-list">
+      <li><span class="src-name">World Health Organization — Electromagnetic Fields</span><br>WHO doesn't set a low general exposure limit, but its own guidance supports low-cost precautionary siting for new construction near power lines.<br><a href="https://www.who.int/teams/environment-climate-change-and-health/radiation-and-health/non-ionizing/emf-projects" target="_blank" rel="noopener">who.int — WHO International EMF Project ↗</a></li>
+      <li><span class="src-name">International Agency for Research on Cancer</span><br>Classified extremely-low-frequency magnetic fields as "possibly carcinogenic to humans" (Group 2B) in 2002, based on pooled childhood leukemia studies.<br><a href="https://www.cancer.gov/about-cancer/causes-prevention/risk/radiation/electromagnetic-fields-fact-sheet" target="_blank" rel="noopener">cancer.gov — NCI fact sheet on EMF and cancer ↗</a></li>
+      <li><span class="src-name">2026 Swiss National Cohort study</span><br>Found a statistical association between residential power-line proximity and Alzheimer's mortality across 3.5 million adults tracked for 18 years; authors caution the mechanism isn't established.<br><a href="https://www.sciencedirect.com/science/article/pii/S0160412026001030" target="_blank" rel="noopener">sciencedirect.com — Swiss National Cohort study ↗</a></li>
+      <li><span class="src-name">CMP's 2018 Foliar Herbicide Plan</span><br>Filed with the Maine Board of Pesticides Control; names the specific products and application methods used on CMP's transmission corridors.<br><a href="https://www.maine.gov/dacf/php/pesticides/documents2/bd_mtgs/feb18/4a%202018%20CMP%20Foliar%20Herbicide%20Plan.pdf" target="_blank" rel="noopener">maine.gov — CMP Foliar Herbicide Plan (2018) ↗</a></li>
+      <li><span class="src-name">IARC — Glyphosate classification</span><br>Classified glyphosate as "probably carcinogenic to humans" (Group 2A) in 2015 — a stronger classification than the one used for EMF.<br><a href="https://www.iarc.who.int/featured-news/media-centre-iarc-news-glyphosate/" target="_blank" rel="noopener">iarc.who.int — Glyphosate classification ↗</a></li>
+      <li><span class="src-name">U.S. EPA — Glyphosate</span><br>EPA's differing position, and the 2022 court decision sending its human-health review back for reconsideration.<br><a href="https://www.epa.gov/ingredients-used-pesticide-products/glyphosate" target="_blank" rel="noopener">epa.gov — Glyphosate ↗</a></li>
+      <li><span class="src-name">CMP's NECEC herbicide pledge (2019)</span><br>CMP committed not to use herbicides on its separate NECEC corridor after public and regulatory pressure — the precedent we're pointing to here.<br><a href="https://www.pressherald.com/2019/05/08/cmp-says-it-wont-use-herbicides-in-proposed-new-power-line-corridor/" target="_blank" rel="noopener">pressherald.com — CMP's 2019 herbicide pledge ↗</a></li>
+      <li><span class="src-name">Maine Climate Council — Scientific Assessment of Climate Change and Its Effects in Maine (2024)</span><br>Projects an earlier fire season, &ldquo;more than a doubling of fire probability,&rdquo; a 2&ndash;4&deg;F rise by 2050, and more intense winter storms; flags Maine's wildland-urban interface as a vulnerability.<br><a href="https://www.maine.gov/future/sites/maine.gov.future/files/inline-files/STS_EXSUM_2024.pdf" target="_blank" rel="noopener">maine.gov — STACS 2024 executive summary ↗</a></li>
+      <li><span class="src-name">Bangor Daily News — Maine's 2025 wildfire season</span><br>750 wildfires through September 2025; 251 in August, more than twice any August in over two decades.<br><a href="https://www.bangordailynews.com/2025/10/21/special-sections/dry-conditions-drive-busy-2025-wildfire-season-0vzoa9n507wn/" target="_blank" rel="noopener">bangordailynews.com — Dry conditions drive busy 2025 wildfire season ↗</a></li>
+      <li><span class="src-name">Central Maine — &ldquo;Maine's wildfire threat is quietly heating up&rdquo; (Sept. 2026)</span><br>Maine Forest Service figures: 420 wildfires in August&ndash;October 2025, about four times the 20-year average for those months.<br><a href="https://www.centralmaine.com/2026/09/07/maines-wildfire-threat-is-quietly-heating-up/" target="_blank" rel="noopener">centralmaine.com ↗</a></li>
+      <li><span class="src-name">Butte County District Attorney — Camp Fire investigation report</span><br>Identifies PG&amp;E's Caribou-Palermo 115 kV transmission line as the cause of the 2018 Camp Fire.<br><a href="https://www.buttecounty.net/DocumentCenter/View/1881/Camp-Fire-Public-Report---Summary-of-the-Camp-Fire-Investigation-PDF" target="_blank" rel="noopener">buttecounty.net — Camp Fire public report ↗</a></li>
+      <li><span class="src-name">Headwaters Economics — Lessons from 30 years of wildfire ignition data</span><br>Analysis of U.S. Forest Service data (1992&ndash;2024): power-line ignitions up roughly 13-fold; the largest average fire size of any human cause.<br><a href="https://headwaterseconomics.org/natural-hazards/wildfire/lessons-from-30-years-of-wildfire-ignition-data/" target="_blank" rel="noopener">headwaterseconomics.org ↗</a></li>
+      <li><span class="src-name">NERC FAC-003-4 — Transmission Vegetation Management</span><br>The national standard applies automatically to lines of 200 kV and above; lower-voltage lines only if designated critical.<br><a href="https://www.ferc.gov/sites/default/files/2020-04/fac-003-4.pdf" target="_blank" rel="noopener">ferc.gov — FAC-003-4 ↗</a></li>
+      <li><span class="src-name">KQED — State probe of the Camp Fire line</span><br>California regulators found a close-up inspection could have caught the worn hook that failed.<br><a href="https://www.kqed.org/news/11789259/state-probe-says-pge-missed-deadly-flaw-on-line-that-sparked-camp-fire" target="_blank" rel="noopener">kqed.org ↗</a></li>
+      <li><span class="src-name">California PUC — West of Devers Draft EIR, Wildland Fire section</span><br>How energized transmission lines constrain aerial and ground firefighting.<br><a href="https://ia.cpuc.ca.gov/environment/info/aspen/westofdevers/deir/d20_wildland_fire.pdf" target="_blank" rel="noopener">cpuc.ca.gov ↗</a></li>
+    </ul></div></section></main><footer class="foot"><div class="wrap"><h2>Stand with your neighbors.</h2><p>Speak up for a better way forward.</p><div class="ctas" style="margin-top:16px"><a class="btn g" href="/take-action">Take action</a><a class="btn g" href="/take-action#document">Document your property</a><a class="btn g" href="https://www.gofundme.com/f/fund-cmp-corridor-intervenors" target="_blank" rel="noopener">Donate &#8599;</a></div><small>Alliance for Responsible Infrastructure &middot; contact@ariforme.org &middot; Docket No. 2025-00276</small></div></footer><div hidden><div class="cal-card" data-until="2026-11-09" data-short="Westbrook CMP open house 6pm"><div class="cal-d"><small>Nov</small><b>9</b></div><div class="cal-t"><strong>CMP open house, Westbrook</strong><span>6&ndash;8pm, 426 Bridge St.</span></div></div><div class="cal-card" data-until="2026-11-09" data-short="Cumberland Council 7pm"><div class="cal-d"><small>Nov</small><b>9</b></div><div class="cal-t"><strong>Cumberland Town Council</strong><span>7pm, public comment</span></div></div><div class="cal-card" data-until="2026-11-10" data-short="Portland ARI session 4pm, CMP 6pm"><div class="cal-d"><small>Nov</small><b>10</b></div><div class="cal-t"><strong>ARI session + CMP open house, Portland</strong><span>4pm and 6pm, Presumpscot Elementary</span></div></div><div class="cal-card" data-until="2026-11-12" data-short="Cumberland CMP open house 6pm"><div class="cal-d"><small>Nov</small><b>12</b></div><div class="cal-t"><strong>CMP open house, Cumberland</strong><span>6pm, Town Hall</span></div></div><div class="cal-card" data-until="2026-11-16" data-short="Portland Council 5pm"><div class="cal-d"><small>Nov</small><b>16</b></div><div class="cal-t"><strong>Portland City Council</strong><span>5pm, City Hall, public comment</span></div></div><div class="cal-card" data-until="2026-11-18" data-short="Portland S&amp;T Committee"><div class="cal-d"><small>Nov</small><b>18</b></div><div class="cal-t"><strong>Portland Sustainability and Transportation</strong><span>Time on the posted agenda</span></div></div><div class="cal-card" data-until="2026-11-19" data-short="Yarmouth Council 7pm"><div class="cal-d"><small>Nov</small><b>19</b></div><div class="cal-t"><strong>Yarmouth Town Council</strong><span>7pm</span></div></div><div class="cal-card" data-until="2026-12-10" data-short="Technical conference, Hallowell 9am"><div class="cal-d"><small>Dec</small><b>10</b></div><div class="cal-t"><strong>Technical conference, Hallowell</strong><span>9am, 26 Katherine Dr, or streamed</span></div></div></div><script>
+(function(){
+var today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'}),shown=0;
+var cards=[].slice.call(document.querySelectorAll('.cal-card')),nextEl=document.getElementById('nextText');
+var up=cards.filter(function(c){return c.getAttribute('data-until')>=today;});
+if(nextEl&&up.length){
+var tp=today.split('-'),endD=new Date(+tp[0],+tp[1]-1,+tp[2]+7),pad=function(n){return (n<10?'0':'')+n;};
+var endS=endD.getFullYear()+'-'+pad(endD.getMonth()+1)+'-'+pad(endD.getDate()),first=up[0].getAttribute('data-until');
+var groups={},order=[];
+var perEvent=window.matchMedia&&window.matchMedia('(max-width:820px)').matches;
+up.forEach(function(c,n){var d=c.getAttribute('data-until');if(d<=endS||d===first){var k=perEvent?d+'#'+n:d;if(!groups[k]){groups[k]=[];order.push(k);}groups[k].push(c.getAttribute('data-short'));}});
+nextEl.textContent='';
+var items=order.map(function(d,i){var p=d.slice(0,10).split('-'),dt=new Date(+p[0],+p[1]-1,+p[2]),s=document.createElement('span'),b=document.createElement('b');
+s.className='nd'+(i===0?' on':'');b.textContent=dt.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}).replace(',','');
+s.appendChild(b);s.appendChild(document.createTextNode(groups[d].join(' \u00b7 ')));nextEl.appendChild(s);return s;});
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){nextEl.className='all';}
+else if(items.length>1){var ni=0;setInterval(function(){items[ni].classList.remove('on');ni=(ni+1)%items.length;items[ni].classList.add('on');},4000);}
+}
+var allCards=document.body.hasAttribute('data-all-cards');
+cards.forEach(function(c){if(c.getAttribute('data-until')<today||(!allCards&&shown>=4)){c.style.display='none';}else{shown++;if(!allCards&&shown>2){c.classList.add('extra');}}});
+var root=document.getElementById('hs');if(!root)return;
+var slides=[].slice.call(root.querySelectorAll('.hs-slide')),tabs=[].slice.call(root.querySelectorAll('.hs-tab'));
+var pauseBtn=root.querySelector('.hs-pause'),cur=0,timer=null,stopped=false,hover=false;
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var m=/^#slide([123])$/.exec(location.hash);
+function show(n){cur=(n+slides.length)%slides.length;slides.forEach(function(s,i){var on=i===cur;s.classList.toggle('on',on);s.setAttribute('aria-hidden',on?'false':'true');s.inert=!on;});tabs.forEach(function(t,i){t.setAttribute('aria-selected',i===cur?'true':'false');});}
+function clear(){if(timer){clearInterval(timer);timer=null;}}
+function run(){clear();if(!stopped&&!hover&&!reduce){timer=setInterval(function(){show(cur+1);},8000);}}
+function label(){pauseBtn.textContent=stopped?'Play':'Pause';pauseBtn.setAttribute('aria-label',stopped?'Play rotating slides':'Pause rotating slides');}
+tabs.forEach(function(t,i){t.addEventListener('click',function(){show(i);run();});});
+root.querySelector('.hs-prev').addEventListener('click',function(){show(cur-1);run();});
+root.querySelector('.hs-next').addEventListener('click',function(){show(cur+1);run();});
+pauseBtn.addEventListener('click',function(){stopped=!stopped;label();run();});
+root.addEventListener('mouseenter',function(){hover=true;run();});
+root.addEventListener('mouseleave',function(){hover=false;run();});
+root.addEventListener('focusin',function(){hover=true;run();});
+root.addEventListener('focusout',function(){hover=false;run();});
+if(m){stopped=true;show(parseInt(m[1],10)-1);}else{show(0);}
+if(reduce){stopped=true;}
+label();run();
+})();
+</script><script>function ariGo(id){var el=document.getElementById(id);if(!el){return false;}window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-8,behavior:'smooth'});return true;}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a){return;}var id=a.getAttribute('href').slice(1);if(id&&ariGo(id)){e.preventDefault();try{history.replaceState(null,'','#'+id);}catch(x){}}},true);window.addEventListener('load',function(){if(location.hash){setTimeout(function(){ariGo(location.hash.slice(1));},300);}});</script>
