@@ -9,6 +9,8 @@ import json
 from html import escape
 from pathlib import Path
 
+from meetings import cards
+
 ROOT = Path(__file__).parent
 OUT = ROOT / "docs"
 SITE = "https://www.stopthecmpline.com"
@@ -43,6 +45,11 @@ REDIRECTS = {"new-page": "/", "home-preview": "/", "new-page-1": "/resources", "
 
 for name, (out, path, title, desc) in PAGES.items():
     block = (ROOT / "pages" / f"{name}.html").read_text(encoding="utf-8")
+    # Meeting cards come from meetings.py. Pages without a visible list carry them hidden, for the dates bar.
+    for empty in ('<div class="cals"></div>', "<div hidden></div>"):
+        block = block.replace(empty, empty.replace("></div>", f">{cards()}</div>"))
+    if cards() not in block:
+        raise SystemExit(f"{name}: no place for the meeting cards")
     jsonld = f'<script type="application/ld+json">{JSONLD}</script>\n' if path == "/" else ""
     robots = '<meta name="robots" content="noindex, nofollow">\n' if PREVIEW else ""
     (OUT / out).write_text(f"""<!DOCTYPE html>
@@ -61,7 +68,7 @@ for name, (out, path, title, desc) in PAGES.items():
 <meta property="og:description" content="{escape(desc)}">
 <meta property="og:image" content="{SITE}/assets/cmp-figure9-rendering.jpg">
 <meta name="twitter:card" content="summary">
-{jsonld}<style>form.signup button,#signupBtn{{font-size:18px}}</style>
+{jsonld}<style>form.signup button,#signupBtn{{font-size:18px}}@media(min-width:821px) and (max-width:1280px){{.nav nav .nav-ari{{display:none}}}}</style>
 </head>
 <body>
 {block}</body>
@@ -84,5 +91,5 @@ for old, new in REDIRECTS.items():
     + "".join(f"<url><loc>{SITE}{p}</loc></url>\n" for _, p, *_ in PAGES.values()) + "</urlset>\n", encoding="utf-8")
 (OUT / "robots.txt").write_text("User-agent: *\n" + ("Disallow: /\n" if PREVIEW else f"Allow: /\nSitemap: {SITE}/sitemap.xml\n"))
 (OUT / ".nojekyll").write_text("")
-(OUT / "CNAME").write_text("www.stopthecmpline.com\n")  # custom domain for GitHub Pages
+(OUT / "CNAME").write_text("www.stopthecmpline.com")  # custom domain for GitHub Pages
 print("built", len(PAGES), "pages")
