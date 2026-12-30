@@ -1,5 +1,5 @@
-"""Council meeting dates shown on stopthecmpline.com: the bar at the top of every page, the home
-page cards and the Take Action list. Past dates hide themselves. Edit here, then run build.py.
+"""Council meeting dates shown on stopthecmpline.com: the bar at the top of every page
+and the Take Action list. Past dates hide themselves. Edit here, then run build.py.
 
 Copied Dec 30, 2026 from each town's own calendar. Workshops are left out.
 - Falmouth: falmouthme.org/calendar.aspx (nothing posted after June 14 yet; add July on when posted)

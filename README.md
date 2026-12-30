@@ -4,7 +4,7 @@ The CMP campaign site of the Alliance for Responsible Infrastructure (ARI). Stat
 
 - **Edit:** change the block in `pages/`, run `python3 build.py`, check the pages, commit and push. Don't edit `docs/*.html` directly.
 - **Files:** images are in `docs/assets/`, PDFs in `docs/s/` (same addresses as on the old Squarespace site).
-- **Meeting dates:** edit `meetings.py` (one list for the top bar, home cards and Take Action). Sources are in its header.
+- **Meeting dates:** edit `meetings.py` (one list for the top bar and Take Action). Sources are in its header.
 - **Date cards** carry `data-until="YYYY-MM-DD"` and hide themselves after that date.
 - **Preview mode:** `PREVIEW = True` in `build.py` keeps search engines out. It is `False` on the live site.
 - **Domain:** `build.py` writes `docs/CNAME` (`www.stopthecmpline.com`). DNS is at Squarespace.
